@@ -1,10 +1,8 @@
-# Practice React Next
+# Early Portfolio
 
-This repo is my portfolio 😁 as well as a place to experiment 🥸 with different React libraries.
+An archived portfolio and playground for React libraries. The original site was deployed at [varunteja007006.netlify.app](https://varunteja007006.netlify.app/). The current [portfolio source](https://github.com/varunteja007006/buildio/tree/main/buildio_pro/apps/portfolio) lives in Buildio.
 
-Check it out here : https://varunteja007006.netlify.app/
-
-### Getting Started
+## Run the archived app
 
 First, run the development server:
 

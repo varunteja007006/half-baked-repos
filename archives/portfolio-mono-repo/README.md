@@ -1,45 +1,16 @@
-# shadcn/ui monorepo template
+# Portfolio Monorepo
 
-This template is for creating a monorepo with shadcn/ui.
+This archived Turborepo contains the previous portfolio, learning apps, and shared shadcn/ui components. The current [portfolio source](https://github.com/varunteja007006/buildio/tree/main/buildio_pro/apps/portfolio) lives in Buildio.
 
-## Usage
+## Run the archived portfolio
 
-```bash
-pnpm dlx shadcn@latest init
+Use Node.js 20 or newer and pnpm 10.20.0. From this directory, run:
+
+```sh
+pnpm install
+pnpm dev:portfolio
 ```
 
-## Adding components
+Use `pnpm dev:learnings` for the learning app. Shared components live in [`packages/ui`](packages/ui/).
 
-To add components to your app, run the following command at the root of your `web` app:
-
-```bash
-pnpm dlx shadcn@latest add button -c apps/web
-```
-
-This will place the ui components in the `packages/ui/src/components` directory.
-
-## Tailwind
-
-Your `tailwind.config.ts` and `globals.css` are already set up to use the components from the `ui` package.
-
-## Using components
-
-To use the components in your app, import them from the `ui` package.
-
-```tsx
-import { Button } from "@workspace/ui/components/button";
-```
-
-## Workspace cleanup
-
-From the repo root, you can remove all `node_modules` and common build/cache directories across apps/packages/workspaces:
-
-```bash
-pnpm clean
-```
-
-Preview what will be removed without deleting anything:
-
-```bash
-pnpm clean:dry
-```
+Run `pnpm clean:dry` to preview the dependency and build directories the workspace cleanup script would remove.

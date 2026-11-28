@@ -1,23 +1,24 @@
 # Half-Baked-Repos
 
-Hi, These projects are made for practice or for referring in future.
+A collection of practice apps, technical demos, tutorials, and archived projects.
 
-- **MY_PC_PYTHON_SCRIPTS:** These files are my windows related python scripts 
+## Browse the examples
 
-- **My Code Snippets:** To store resused code snippets
+- [Apps](apps/) — standalone experiments and integrations.
+- [Concepts](concepts/) — focused examples, including the [form fields and UI demos](concepts/form-fields/README.md).
+- [Tutorials](tutorial/) — projects built while following tutorials.
+- [Code snippets](code-snippets/) — reusable examples.
 
-  - initial css setup.scss : Very initial css setup configuration.
+Use [`concepts/form-fields`](concepts/form-fields/README.md) for the form fields demo. [`apps/form-fields`](apps/form-fields/README.md) contains the same demo.
 
-- **Practice JS:** As the name suggests to practice JavaScript related topics/problems. 
+## Archived projects
 
-- **Practice Projects:** Small practice projects. 
+- [Eggsy](apps/eggsy/README.md) — the app moved to Buildio.
+- [Portfolio monorepo](archives/portfolio-mono-repo/README.md) — superseded by the Buildio portfolio.
+- [Early portfolio](archives/old-portfolio/README.md) — React experiments and learning notes.
+- [Vehicle Management](vehicle-management/README.md) — archived Next.js and Expo prototype.
+- [More archived projects](archives/) — earlier app and framework experiments.
 
-- **Practice Python:** Practice Python by solving problems or noting the topics.
+## Workspace cleanup
 
-- **Practice React:** Practice react related topics & problems.
-
-- **basicWebDev:** Simple HTML5, CSS3, JavaScript project. Practicing the basics and core concepts of Web Development.
-
-- **mongodbtest:** To practice mongodb queries in mongosh.
-
-Thank you for checking out this repo 😇.
+Run `pnpm clean:dry` from the repository root to preview which dependency and build directories the cleanup script would remove.
